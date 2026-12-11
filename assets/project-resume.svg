@@ -4,8 +4,8 @@
   <rect x="18" y="18" width="3" height="14" rx="1.5" fill="#22d3ee"/>
   <text x="30" y="30" fill="#67e8f9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="650" letter-spacing="1.4">FULL STACK · AI</text>
   <text x="18" y="58" fill="#f8fafc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">AI-Powered Resume Analyzer</text>
-  <text x="18" y="84" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Parses resumes and scores them against a job with</text>
-  <text x="18" y="104" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Groq, then ranks candidates with JWT-secured roles.</text>
+  <text x="18" y="84" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Parses resumes and scores them against the job</text>
+  <text x="18" y="104" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">with Groq, then ranks the candidates.</text>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#e8eef7">
     <rect x="18" y="122" width="60" height="28" rx="8" fill="#122033" stroke="#24506a"/>
     <text x="48" y="141" text-anchor="middle">React</text>

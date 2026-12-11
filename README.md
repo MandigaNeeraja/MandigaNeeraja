@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Neeraja Mandiga. Software Engineer, AI/ML Developer, and Backend Developer. Building intelligent applications and scalable software solutions." width="100%" />
+  <img src="./assets/header.svg" alt="Neeraja Mandiga. Software Engineer, AI/ML Developer, Backend Developer, Full Stack Developer, and Gen AI Developer. Building full-stack products, generative AI, and RAG applications." width="100%" />
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 <h2 align="center">About</h2>
 
 <p align="center">
-  <img src="./assets/about.svg" alt="About Neeraja Mandiga. Computer Science student specializing in Artificial Intelligence and Machine Learning. She builds backend APIs, full-stack applications, and practical machine learning features. Now: IT Associate Trainee at Newmark, Hyderabad. Education: B.Tech CSE (AI and ML), Aditya University, CGPA 8.73. Focus: backend systems, full-stack products, and applied AI. She works across React, ASP.NET Core, Flask, and SQL Server, and trains computer-vision models." width="100%" />
+  <img src="./assets/about.svg" alt="About Neeraja Mandiga. Computer Science student specializing in Artificial Intelligence and Machine Learning. She builds full-stack products, generative AI features, and RAG applications. Now: IT Associate Trainee at Newmark, Hyderabad. Education: B.Tech CSE (AI and ML), Aditya University, CGPA 8.73. Focus: generative AI, full-stack products, and RAG applications. She works across React, ASP.NET Core, Flask, and SQL Server, and trains computer-vision models." width="100%" />
 </p>
 
 <h2 align="center">Technology Stack</h2>
@@ -29,7 +29,7 @@
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<img src="./assets/project-resume.svg" alt="AI-Powered Resume Analyzer. Parses resumes, scores them against a job with Groq, and ranks candidates with JWT. Stack: React, ASP.NET Core, SQL Server, EF Core, Groq, JWT." width="100%" />
+<img src="./assets/project-resume.svg" alt="AI-Powered Resume Analyzer. Parses resumes, scores them against the job with Groq, and ranks the candidates. Stack: React, ASP.NET Core, SQL Server, EF Core, Groq, JWT." width="100%" />
 <br>
 <a href="https://github.com/MandigaNeeraja/RecruitPro-Hiring-management-system">Repository</a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -39,6 +39,8 @@
 <img src="./assets/project-medicinal.svg" alt="Medicinal Plant Identification. Identifies 19 medicinal plants from a leaf image with MobileNetV2, Flask, and a LangChain assistant. Stack: Python, TensorFlow, Keras, Flask, MobileNetV2, OpenCV, LangChain." width="100%" />
 <br>
 <a href="https://github.com/MandigaNeeraja/medicinal-plant-identification">Repository</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://medicinal-plant-frontend.onrender.com/">Live</a>
 </td>
 </tr>
 <tr>
@@ -64,22 +66,9 @@
 
 <h2 align="center">Professional Experience</h2>
 
-### Information Technology Associate Trainee — Newmark
-
-**Newmark CRE Services Private Limited** · Hyderabad, India · May 2026 – Present
-
-- Built enterprise web applications with ASP.NET Core, React, Entity Framework Core, and SQL Server.
-- Designed REST APIs, authentication, and database-backed workflows.
-- Built an AI-powered resume analyzer for screening, ATS scoring, candidate ranking, and the recruitment workflow.
-- Used Git and Azure DevOps for source control, collaboration, and CI/CD.
-
-### AI Intern — Himitsu Lab
-
-**Himitsu Lab Limited** · Yokohama, Japan · Remote · February 2025 – January 2026
-
-- Extended React and AntV X6 frameworks to improve visualization and interaction.
-- Implemented cognitive models used for intelligent decision-making features.
-- Improved responsive UI components and worked with the AI team on machine learning and deep learning models.
+<p align="center">
+  <img src="./assets/experience.svg" alt="Professional experience. Information Technology Associate Trainee at Newmark CRE Services Private Limited, Hyderabad, India, May 2026 to present. Worked on several products: full-stack features, REST APIs in ASP.NET Core and FastAPI, SQL query improvements on SQL Server and Azure SQL, and bug fixes with the team, released through Git and Azure DevOps. Freshdesk AI agent with RAG answers on Azure AI Search, Redis for scale, and LLM assignment. React and .NET dashboard with Azure AD for routing rules, agent capacity, audit, and dry-run. Resume analyzer with JWT sign-in: Groq scores resumes against the job and ranks candidates. AI Intern at Himitsu Lab Limited, Yokohama, Japan, remote, February 2025 to January 2026." width="100%" />
+</p>
 
 <h2 align="center">GitHub Statistics</h2>
 
@@ -106,21 +95,17 @@
 <h2 align="center">Areas of Interest</h2>
 
 <p align="center">
-  <code>Backend APIs</code>
-  &nbsp;
-  <code>Authentication</code>
-  &nbsp;
-  <code>Applied Machine Learning</code>
-  &nbsp;
-  <code>Computer Vision</code>
-  <br><br>
   <code>Generative AI</code>
-  &nbsp;
-  <code>Natural Language Processing</code>
   &nbsp;
   <code>Full-Stack Development</code>
   &nbsp;
-  <code>DevOps</code>
+  <code>RAG Applications</code>
+  <br><br>
+  <code>Backend APIs</code>
+  &nbsp;
+  <code>Natural Language Processing</code>
+  &nbsp;
+  <code>Computer Vision</code>
 </p>
 
 <h2 align="center">Contact</h2>
@@ -138,6 +123,6 @@
 </p>
 
 <p align="center">
-  I am looking for software engineering roles where I can build reliable backend systems and practical AI features.<br>
+  I am looking for software engineering roles where I can build full-stack products, generative AI, and RAG applications.<br>
   Thank you for visiting.
 </p>

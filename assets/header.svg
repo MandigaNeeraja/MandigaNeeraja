@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="bannerTitle bannerDesc">
   <title id="bannerTitle">Neeraja Mandiga</title>
-  <desc id="bannerDesc">Software Engineer, AI/ML Developer, and Backend Developer. Building intelligent applications and scalable software solutions.</desc>
+  <desc id="bannerDesc">Software Engineer, AI/ML Developer, Backend Developer, Full Stack Developer, and Gen AI Developer. Building full-stack products, generative AI, and RAG applications.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#05080f"/>
@@ -34,8 +34,8 @@
   </g>
 
   <text x="600" y="112" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="48" font-weight="650" letter-spacing="4">NEERAJA MANDIGA</text>
-  <text x="600" y="154" text-anchor="middle" fill="#67e8f9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="500">Software Engineer  |  AI/ML Developer  |  Backend Developer</text>
+  <text x="600" y="154" text-anchor="middle" fill="#67e8f9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="500">Software Engineer  |  AI/ML Developer  |  Backend Developer  |  Full Stack Developer  |  Gen AI Developer</text>
   <line x1="520" y1="176" x2="680" y2="176" stroke="#22d3ee" stroke-width="1.5" stroke-opacity="0.85"/>
-  <text x="600" y="210" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16">Building intelligent applications and scalable software solutions.</text>
+  <text x="600" y="210" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16">Building full-stack products, generative AI, and RAG applications.</text>
   <text x="600" y="246" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Newmark  ·  IT Associate Trainee  ·  B.Tech CSE, AI &amp; ML</text>
 </svg>

@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="408" viewBox="0 0 880 408" role="img" aria-labelledby="aboutTitle aboutDesc">
   <title id="aboutTitle">About Neeraja Mandiga</title>
-  <desc id="aboutDesc">Computer Science student specializing in Artificial Intelligence and Machine Learning. IT Associate Trainee at Newmark in Hyderabad. B.Tech CSE (AI and ML) at Aditya University, CGPA 8.73. Focused on backend systems, full-stack products, and applied AI.</desc>
+  <desc id="aboutDesc">Computer Science student specializing in Artificial Intelligence and Machine Learning. IT Associate Trainee at Newmark in Hyderabad. B.Tech CSE (AI and ML) at Aditya University, CGPA 8.73. Focused on generative AI, full-stack products, and RAG applications.</desc>
   <rect width="880" height="408" rx="16" fill="#0b1220"/>
   <rect x="0.5" y="0.5" width="879" height="407" rx="16" fill="none" stroke="#16324a"/>
   <rect width="880" height="3" fill="#22d3ee"/>
 
   <text x="440" y="48" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16">Computer Science student specializing in Artificial Intelligence and Machine Learning.</text>
-  <text x="440" y="74" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5">I build backend APIs, full-stack applications, and practical machine learning features.</text>
+  <text x="440" y="74" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5">I build full-stack products, generative AI features, and RAG applications.</text>
   <line x1="40" y1="96" x2="840" y2="96" stroke="#1c3348"/>
 
   <rect x="22" y="116" width="268" height="148" rx="12" fill="#0e1726" stroke="#1c3348"/>
@@ -25,9 +25,9 @@
   <rect x="590" y="116" width="268" height="148" rx="12" fill="#0e1726" stroke="#1c3348"/>
   <rect x="608" y="136" width="3" height="14" rx="1.5" fill="#22d3ee"/>
   <text x="620" y="148" fill="#67e8f9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="650" letter-spacing="1.6">FOCUS</text>
-  <text x="608" y="178" fill="#f1f5f9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Backend systems</text>
+  <text x="608" y="178" fill="#f1f5f9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Generative AI</text>
   <text x="608" y="202" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Full-stack products</text>
-  <text x="608" y="224" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Applied AI</text>
+  <text x="608" y="224" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">RAG applications</text>
 
   <text x="40" y="308" fill="#cbd5e1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">I work across React interfaces, ASP.NET Core and Flask APIs, and SQL Server.</text>
   <text x="40" y="332" fill="#cbd5e1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">I train and integrate computer-vision models for real product tasks.</text>

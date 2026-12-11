@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="640" viewBox="0 0 880 640" role="img" aria-labelledby="expTitle expDesc">
+  <title id="expTitle">Professional experience</title>
+  <desc id="expDesc">Information Technology Associate Trainee at Newmark. Worked on several products: full-stack features, REST APIs, SQL query improvements, and bug fixes with the team. Projects included a Freshdesk AI agent with RAG, Redis, and a React and .NET dashboard, and a resume analyzer. AI Intern at Himitsu Lab.</desc>
+  <rect width="880" height="640" rx="16" fill="#0b1220"/>
+  <rect x="0.5" y="0.5" width="879" height="639" rx="16" fill="none" stroke="#16324a"/>
+  <rect width="880" height="3" fill="#22d3ee"/>
+
+  <rect x="22" y="22" width="836" height="368" rx="12" fill="#0e1726" stroke="#1c3348"/>
+  <rect x="40" y="42" width="3" height="14" rx="1.5" fill="#22d3ee"/>
+  <text x="52" y="54" fill="#67e8f9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="650" letter-spacing="1.4">CURRENT</text>
+  <text x="40" y="86" fill="#f8fafc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">Information Technology Associate Trainee</text>
+  <text x="40" y="110" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Newmark CRE Services Private Limited · Hyderabad, India · May 2026 – Present</text>
+  <text x="40" y="144" fill="#e2e8f0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">Worked on several products at once: full-stack features, REST APIs, SQL tuning, and bug fixes.</text>
+  <text x="40" y="166" fill="#e2e8f0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">Partnered with the team to trace failures across the UI, APIs, and database and ship the fix.</text>
+  <g fill="#22d3ee">
+    <circle cx="46" cy="198" r="2.4"/>
+    <circle cx="46" cy="224" r="2.4"/>
+    <circle cx="46" cy="250" r="2.4"/>
+    <circle cx="46" cy="276" r="2.4"/>
+    <circle cx="46" cy="302" r="2.4"/>
+    <circle cx="46" cy="328" r="2.4"/>
+  </g>
+  <g fill="#cbd5e1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">
+    <text x="60" y="202">Built REST APIs in ASP.NET Core and FastAPI, with JWT and Azure AD sign-in on the products that needed it.</text>
+    <text x="60" y="228">Improved SQL queries and data access on SQL Server and Azure SQL so screens and routing stayed fast.</text>
+    <text x="60" y="254">Fixed defects with the team and released them through Git and Azure DevOps, including CI/CD.</text>
+    <text x="60" y="280">Freshdesk AI agent: RAG answers on Azure AI Search, Redis for scale, and LLM assignment by shift and load.</text>
+    <text x="60" y="306">React and .NET dashboard for routing rules, agent capacity, audit, and dry-run before writing to Freshdesk.</text>
+    <text x="60" y="332">Resume analyzer: Groq scores each resume against the job and ranks candidates, with JWT sign-in.</text>
+  </g>
+
+  <rect x="22" y="406" width="836" height="208" rx="12" fill="#0e1726" stroke="#1c3348"/>
+  <rect x="40" y="426" width="3" height="14" rx="1.5" fill="#22d3ee"/>
+  <text x="52" y="438" fill="#67e8f9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="650" letter-spacing="1.4">FEB 2025 – JAN 2026</text>
+  <text x="40" y="470" fill="#f8fafc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">AI Intern</text>
+  <text x="40" y="494" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Himitsu Lab Limited · Yokohama, Japan · Remote</text>
+  <g fill="#22d3ee">
+    <circle cx="46" cy="528" r="2.4"/>
+    <circle cx="46" cy="554" r="2.4"/>
+    <circle cx="46" cy="580" r="2.4"/>
+  </g>
+  <g fill="#cbd5e1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">
+    <text x="60" y="532">Extended React and AntV X6 frameworks to improve visualization and interaction.</text>
+    <text x="60" y="558">Implemented cognitive models used for intelligent decision-making features.</text>
+    <text x="60" y="584">Improved responsive UI components and worked with the AI team on machine learning and deep learning models.</text>
+  </g>
+</svg>
