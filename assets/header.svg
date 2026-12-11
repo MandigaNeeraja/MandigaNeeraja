@@ -1,40 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="bannerTitle bannerDesc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="bannerTitle bannerDesc">
   <title id="bannerTitle">Neeraja Mandiga</title>
   <desc id="bannerDesc">Software Engineer, AI/ML Developer, and Backend Developer. Building intelligent applications and scalable software solutions.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#070b14"/>
-      <stop offset="55%" stop-color="#0b1220"/>
-      <stop offset="100%" stop-color="#0a1628"/>
+      <stop offset="0%" stop-color="#05080f"/>
+      <stop offset="48%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#0a1a2e"/>
     </linearGradient>
-    <radialGradient id="glowCyan" cx="88%" cy="8%" r="58%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.20"/>
+    <radialGradient id="glowCyan" cx="78%" cy="0%" r="62%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
       <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowBlue" cx="0%" cy="100%" r="52%">
-      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.32"/>
+    <radialGradient id="glowBlue" cx="12%" cy="100%" r="58%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.40"/>
       <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
     </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#7dd3fc" fill-opacity="0.16"/>
+    </pattern>
   </defs>
 
-  <rect width="1200" height="280" fill="url(#bg)"/>
-  <rect width="1200" height="280" fill="url(#glowCyan)"/>
-  <rect width="1200" height="280" fill="url(#glowBlue)"/>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#glowCyan)"/>
+  <rect width="1200" height="300" fill="url(#glowBlue)"/>
+  <rect width="1200" height="300" fill="url(#dots)"/>
+  <rect x="0" y="0" width="1200" height="3" fill="#22d3ee"/>
 
-  <g stroke="#7dd3fc" stroke-opacity="0.07" stroke-width="1">
-    <line x1="0" y1="56" x2="1200" y2="56"/>
-    <line x1="0" y1="224" x2="1200" y2="224"/>
-    <line x1="280" y1="0" x2="280" y2="280"/>
-    <line x1="920" y1="0" x2="920" y2="280"/>
+  <g fill="none" stroke="#67e8f9" stroke-width="1.4" stroke-opacity="0.75">
+    <path d="M28 28 H68 M28 28 V68"/>
+    <path d="M1172 28 H1132 M1172 28 V68"/>
+    <path d="M28 272 H68 M28 272 V232"/>
+    <path d="M1172 272 H1132 M1172 272 V232"/>
   </g>
 
-  <rect x="0" y="0" width="1200" height="3" fill="#38bdf8"/>
-  <rect x="48" y="72" width="3" height="136" rx="1.5" fill="#22d3ee"/>
-
-  <text x="72" y="118" fill="#f8fafc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="650" letter-spacing="3">NEERAJA MANDIGA</text>
-  <text x="72" y="164" fill="#67e8f9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="500">Software Engineer  |  AI/ML Developer  |  Backend Developer</text>
-  <text x="72" y="202" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16">Building intelligent applications and scalable software solutions.</text>
-
-  <rect x="1036" y="88" width="104" height="104" rx="14" fill="#0b1220" stroke="#38bdf8" stroke-opacity="0.55"/>
-  <text x="1088" y="152" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="650" letter-spacing="1">NM</text>
+  <text x="600" y="112" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="48" font-weight="650" letter-spacing="4">NEERAJA MANDIGA</text>
+  <text x="600" y="154" text-anchor="middle" fill="#67e8f9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="500">Software Engineer  |  AI/ML Developer  |  Backend Developer</text>
+  <line x1="520" y1="176" x2="680" y2="176" stroke="#22d3ee" stroke-width="1.5" stroke-opacity="0.85"/>
+  <text x="600" y="210" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16">Building intelligent applications and scalable software solutions.</text>
+  <text x="600" y="246" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">Newmark  ·  IT Associate Trainee  ·  B.Tech CSE, AI &amp; ML</text>
 </svg>
