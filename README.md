@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://mandiganeeraja.github.io/Neeraja-portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/View_Portfolio-0E7490?style=for-the-badge" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/mandiga-neeraja-014517290"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&logo=linkedin&logoColor=67E8F9" /></a>
-  &nbsp;
-  <a href="mailto:mandiganeeraja@gmail.com"><img alt="Email Neeraja Mandiga" src="https://img.shields.io/badge/Email-0B1220?style=for-the-badge&logo=gmail&logoColor=67E8F9" /></a>
-  &nbsp;
-  <a href="https://leetcode.com/u/Mandiga_Neeraja/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-0B1220?style=for-the-badge&logo=leetcode&logoColor=67E8F9" /></a>
+  <a href="https://mandiganeeraja.github.io/Neeraja-portfolio/">Portfolio</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/mandiga-neeraja-014517290">LinkedIn</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:mandiganeeraja@gmail.com">Email</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/Mandiga_Neeraja/">LeetCode</a>
 </p>
 
 <p align="center">
@@ -17,13 +17,11 @@
   I build backend APIs, full-stack applications, and practical machine learning features.
 </p>
 
-<div align="center">
-
-| Now | Education | Focus |
-| :---: | :---: | :---: |
-| IT Associate Trainee at Newmark, Hyderabad | B.Tech CSE (AI & ML), Aditya University · CGPA 8.73 | Backend systems, full-stack products, applied AI |
-
-</div>
+<p align="center">
+  <strong>Now</strong> &nbsp; IT Associate Trainee, Newmark<br>
+  <strong>Education</strong> &nbsp; B.Tech CSE (AI & ML), Aditya University · CGPA 8.73<br>
+  <strong>Focus</strong> &nbsp; Backend systems, full-stack products, applied AI
+</p>
 
 <h2 align="center">About</h2>
 
@@ -31,97 +29,95 @@ I work across React interfaces, ASP.NET Core and Flask APIs, and SQL Server. Alo
 
 <h2 align="center">Technology Stack</h2>
 
+**Languages**
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,cs,ts,react,dotnet,flask,tensorflow,redis&theme=dark&perline=8" alt="Core technologies: Python, C#, TypeScript, React, ASP.NET, Flask, TensorFlow, and Redis" />
+  <img src="https://skillicons.dev/icons?i=py,java,c,cs,js,ts&theme=dark&perline=6" alt="Python, Java, C, C#, JavaScript, and TypeScript" />
 </p>
 
-<p align="center"><sub>Core technologies from projects and internship work</sub></p>
+Python · Java · C · C# · JavaScript · TypeScript · SQL
 
-<br>
+**Frontend**
 
-| Languages | Frontend |
-| :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=py,java,c,cs,js,ts&theme=dark&perline=6" alt="Python, Java, C, C#, JavaScript, and TypeScript" /><br>SQL | <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark&perline=5" alt="React.js, Next.js, HTML5, CSS3, and Tailwind CSS" /> |
-| **Backend** | **AI / Machine Learning** |
-| <img src="https://skillicons.dev/icons?i=dotnet,nodejs,nestjs,flask&theme=dark&perline=4" alt="ASP.NET Core, Node.js, NestJS, and Flask" /><br>ASP.NET Core · .NET Web API | <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark&perline=3" alt="TensorFlow, PyTorch, and OpenCV" /><br>Keras · NLP · Generative AI · LangChain |
-| **Databases** | **Tools** |
-| <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=dark&perline=3" alt="PostgreSQL, MongoDB, and Redis" /><br>SQL Server | <img src="https://skillicons.dev/icons?i=git,github,docker,azure,vscode&theme=dark&perline=5" alt="Git, GitHub, Docker, Azure, and VS Code" /><br>Git · GitHub · Docker · Azure DevOps · VS Code |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark&perline=5" alt="React.js, Next.js, HTML5, CSS3, and Tailwind CSS" />
+</p>
+
+React.js · Next.js · HTML5 · CSS3 · Tailwind CSS
+
+**Backend**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=dotnet,nodejs,nestjs,flask&theme=dark&perline=4" alt="ASP.NET Core, Node.js, NestJS, and Flask" />
+</p>
+
+ASP.NET Core · .NET Web API · Node.js · NestJS · Flask
+
+**AI / Machine Learning**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark&perline=3" alt="TensorFlow, PyTorch, and OpenCV" />
+</p>
+
+TensorFlow · Keras · PyTorch · OpenCV · NLP · Generative AI · LangChain
+
+**Databases**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=dark&perline=3" alt="PostgreSQL, MongoDB, and Redis" />
+</p>
+
+SQL Server · PostgreSQL · MongoDB · Redis
+
+**Tools**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,azure,vscode&theme=dark&perline=5" alt="Git, GitHub, Docker, Azure, and VS Code" />
+</p>
+
+Git · GitHub · Docker · Azure DevOps · VS Code
 
 <h2 align="center">Featured Projects</h2>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### [AI-Powered Resume Analyzer](https://github.com/MandigaNeeraja/RecruitPro-Hiring-management-system)
-
-Full Stack · AI
 
 Parses resumes, scores them against a job with Groq, and ranks candidates through a JWT-secured hiring workflow on ASP.NET Core and SQL Server.
 
-`React` `ASP.NET Core` `SQL Server` `EF Core` `Groq` `JWT`
+React · ASP.NET Core · SQL Server · EF Core · Groq · JWT
 
 [Repository](https://github.com/MandigaNeeraja/RecruitPro-Hiring-management-system) · [Live](https://niia-26-cv-analyzer.azurewebsites.net/)
 
-</td>
-<td width="50%" valign="top">
-
 ### [Medicinal Plant Identification](https://github.com/MandigaNeeraja/medicinal-plant-identification)
-
-Computer Vision
 
 Classifies leaf images across 19 medicinal plant categories with MobileNetV2. A Flask app returns the prediction, and a LangChain assistant answers follow-up questions through Groq.
 
-`Python` `TensorFlow` `Keras` `MobileNetV2` `OpenCV` `Flask`
+Python · TensorFlow · Keras · MobileNetV2 · OpenCV · Flask · LangChain
 
 [Repository](https://github.com/MandigaNeeraja/medicinal-plant-identification)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### [Plant Disease Detection](https://github.com/MandigaNeeraja/Plant-Disease-Detection)
-
-Computer Vision
 
 Flask app that classifies a leaf image as Black Rot, ESCA, Healthy, or Leaf Blight using a TensorFlow/Keras convolutional network.
 
-`Python` `TensorFlow` `Keras` `Flask`
+Python · TensorFlow · Keras · Flask
 
 [Repository](https://github.com/MandigaNeeraja/Plant-Disease-Detection)
 
-</td>
-<td width="50%" valign="top">
-
 ### [Product Catalog with Redis Caching](https://github.com/MandigaNeeraja/RedisLearning)
-
-Backend
 
 ASP.NET Core product API on SQL Server. Reads check Redis first, then load SQL Server on a miss and write the result back. A React client is in the same repository.
 
-`C#` `ASP.NET Core` `SQL Server` `Redis` `EF Core` `React`
+C# · ASP.NET Core · SQL Server · Redis · EF Core · React
 
 [Repository](https://github.com/MandigaNeeraja/RedisLearning)
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
 ### [Personal AI Chatbot](https://github.com/MandigaNeeraja/Personal-ChatBot)
-
-Generative AI
 
 Terminal chatbot that sends each message to GPT-3.5-turbo through the Bolt IoT OpenAI client. The API key is read from the environment.
 
-`Python` `Bolt IoT` `GPT-3.5-turbo`
+Python · Bolt IoT · GPT-3.5-turbo
 
 [Repository](https://github.com/MandigaNeeraja/Personal-ChatBot)
-
-</td>
-</tr>
-</table>
 
 <h2 align="center">Professional Experience</h2>
 
@@ -145,9 +141,11 @@ Terminal chatbot that sends each message to GPT-3.5-turbo through the Bolt IoT O
 <h2 align="center">GitHub Statistics</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MandigaNeeraja&show_icons=true&hide_border=true&bg_color=0b1020&title_color=67e8f9&icon_color=38bdf8&text_color=e2e8f0&ring_color=38bdf8" alt="GitHub contribution statistics for MandigaNeeraja" height="165" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MandigaNeeraja&layout=compact&hide_border=true&bg_color=0b1020&title_color=67e8f9&text_color=e2e8f0&langs_count=6" alt="Top programming languages on GitHub for MandigaNeeraja" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=MandigaNeeraja&show_icons=true&hide_border=true&bg_color=0b1020&title_color=67e8f9&icon_color=38bdf8&text_color=e2e8f0&ring_color=38bdf8" alt="GitHub contribution statistics for MandigaNeeraja" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MandigaNeeraja&layout=compact&hide_border=true&bg_color=0b1020&title_color=67e8f9&text_color=e2e8f0&langs_count=6" alt="Top programming languages on GitHub for MandigaNeeraja" />
 </p>
 
 <p align="center">
@@ -167,21 +165,8 @@ Terminal chatbot that sends each message to GPT-3.5-turbo through the Bolt IoT O
 <h2 align="center">Areas of Interest</h2>
 
 <p align="center">
-  <code>Backend APIs</code>
-  &nbsp;
-  <code>Authentication</code>
-  &nbsp;
-  <code>Applied Machine Learning</code>
-  &nbsp;
-  <code>Computer Vision</code>
-  <br><br>
-  <code>Generative AI</code>
-  &nbsp;
-  <code>Natural Language Processing</code>
-  &nbsp;
-  <code>Full-Stack Development</code>
-  &nbsp;
-  <code>DevOps</code>
+  Backend APIs · Authentication · Applied Machine Learning · Computer Vision<br>
+  Generative AI · Natural Language Processing · Full-Stack Development · DevOps
 </p>
 
 <h2 align="center">Contact</h2>
