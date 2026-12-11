@@ -12,22 +12,11 @@
   <a href="https://leetcode.com/u/Mandiga_Neeraja/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-0B1220?style=for-the-badge&logo=leetcode&logoColor=67E8F9" /></a>
 </p>
 
-<p align="center">
-  Computer Science student specializing in Artificial Intelligence and Machine Learning.<br>
-  I build backend APIs, full-stack applications, and practical machine learning features.
-</p>
-
-<div align="center">
-
-| Now | Education | Focus |
-| :---: | :---: | :---: |
-| IT Associate Trainee at Newmark, Hyderabad | B.Tech CSE (AI & ML), Aditya University · CGPA 8.73 | Backend systems, full-stack products, applied AI |
-
-</div>
-
 <h2 align="center">About</h2>
 
-I work across React interfaces, ASP.NET Core and Flask APIs, and SQL Server. Alongside that, I train and integrate computer-vision models. The work I care about is software a team can run: authenticated APIs, clear data models, and machine learning used for a specific product task.
+<p align="center">
+  <img src="./assets/about.svg" alt="About Neeraja Mandiga. Computer Science student specializing in Artificial Intelligence and Machine Learning. She builds backend APIs, full-stack applications, and practical machine learning features. Now: IT Associate Trainee at Newmark, Hyderabad. Education: B.Tech CSE (AI and ML), Aditya University, CGPA 8.73. Focus: backend systems, full-stack products, and applied AI. She works across React, ASP.NET Core, Flask, and SQL Server, and trains computer-vision models." width="100%" />
+</p>
 
 <h2 align="center">Technology Stack</h2>
 
@@ -37,79 +26,23 @@ I work across React interfaces, ASP.NET Core and Flask APIs, and SQL Server. Alo
 
 <h2 align="center">Featured Projects</h2>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+  <img src="./assets/projects.svg" alt="Featured projects. AI-Powered Resume Analyzer: parses resumes, scores them against a job with Groq, and ranks candidates with JWT. Stack: React, ASP.NET Core, SQL Server, EF Core, Groq, JWT. Medicinal Plant Identification: identifies 19 medicinal plants from a leaf image with MobileNetV2, Flask, and a LangChain assistant. Stack: Python, TensorFlow, Keras, Flask, MobileNetV2, OpenCV, LangChain. Plant Disease Detection: classifies a leaf as Black Rot, ESCA, Healthy, or Leaf Blight. Stack: Python, TensorFlow, Keras, Flask. Product Catalog with Redis: reads Redis first, then SQL Server on a miss. Stack: C#, ASP.NET Core, SQL Server, Redis, EF Core, React. Personal AI Chatbot: terminal chatbot using GPT-3.5-turbo through Bolt IoT, with the API key read from the environment. Stack: Python, Bolt IoT, GPT-3.5-turbo." width="100%" />
+</p>
 
-### [AI-Powered Resume Analyzer](https://github.com/MandigaNeeraja/RecruitPro-Hiring-management-system)
-
-Full Stack · AI
-
-Parses resumes, scores them against a job with Groq, and ranks candidates through a JWT-secured hiring workflow on ASP.NET Core and SQL Server.
-
-`React` `ASP.NET Core` `SQL Server` `EF Core` `Groq` `JWT`
-
-[Repository](https://github.com/MandigaNeeraja/RecruitPro-Hiring-management-system) · [Live](https://niia-26-cv-analyzer.azurewebsites.net/)
-
-</td>
-<td width="50%" valign="top">
-
-### [Medicinal Plant Identification](https://github.com/MandigaNeeraja/medicinal-plant-identification)
-
-Computer Vision
-
-Classifies leaf images across 19 medicinal plant categories with MobileNetV2. A Flask app returns the prediction, and a LangChain assistant answers follow-up questions through Groq.
-
-`Python` `TensorFlow` `Keras` `MobileNetV2` `OpenCV` `Flask`
-
-[Repository](https://github.com/MandigaNeeraja/medicinal-plant-identification)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Plant Disease Detection](https://github.com/MandigaNeeraja/Plant-Disease-Detection)
-
-Computer Vision
-
-Flask app that classifies a leaf image as Black Rot, ESCA, Healthy, or Leaf Blight using a TensorFlow/Keras convolutional network.
-
-`Python` `TensorFlow` `Keras` `Flask`
-
-[Repository](https://github.com/MandigaNeeraja/Plant-Disease-Detection)
-
-</td>
-<td width="50%" valign="top">
-
-### [Product Catalog with Redis Caching](https://github.com/MandigaNeeraja/RedisLearning)
-
-Backend
-
-ASP.NET Core product API on SQL Server. Reads check Redis first, then load SQL Server on a miss and write the result back. A React client is in the same repository.
-
-`C#` `ASP.NET Core` `SQL Server` `Redis` `EF Core` `React`
-
-[Repository](https://github.com/MandigaNeeraja/RedisLearning)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### [Personal AI Chatbot](https://github.com/MandigaNeeraja/Personal-ChatBot)
-
-Generative AI
-
-Terminal chatbot that sends each message to GPT-3.5-turbo through the Bolt IoT OpenAI client. The API key is read from the environment.
-
-`Python` `Bolt IoT` `GPT-3.5-turbo`
-
-[Repository](https://github.com/MandigaNeeraja/Personal-ChatBot)
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/MandigaNeeraja/RecruitPro-Hiring-management-system">AI-Powered Resume Analyzer</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://niia-26-cv-analyzer.azurewebsites.net/">Live</a>
+  <br>
+  <a href="https://github.com/MandigaNeeraja/medicinal-plant-identification">Medicinal Plant Identification</a>
+  <br>
+  <a href="https://github.com/MandigaNeeraja/Plant-Disease-Detection">Plant Disease Detection</a>
+  <br>
+  <a href="https://github.com/MandigaNeeraja/RedisLearning">Product Catalog with Redis Caching</a>
+  <br>
+  <a href="https://github.com/MandigaNeeraja/Personal-ChatBot">Personal AI Chatbot</a>
+</p>
 
 <h2 align="center">Professional Experience</h2>
 
