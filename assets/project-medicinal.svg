@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="214" viewBox="0 0 410 214" role="img" aria-label="Medicinal Plant Identification">
+  <title>Medicinal Plant Identification</title>
+  <rect x="0" y="0" width="410" height="214" rx="12" fill="#0e1726" stroke="#1c3348"/>
+  <rect x="18" y="18" width="3" height="14" rx="1.5" fill="#22d3ee"/>
+  <text x="30" y="30" fill="#67e8f9" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="650" letter-spacing="1.4">COMPUTER VISION</text>
+  <text x="18" y="58" fill="#f8fafc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">Medicinal Plant Identification</text>
+  <text x="18" y="84" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Identifies 19 medicinal plants from a leaf image</text>
+  <text x="18" y="104" fill="#94a3b8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">with MobileNetV2, Flask, and a LangChain assistant.</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#e8eef7">
+    <rect x="18" y="122" width="70" height="28" rx="8" fill="#122033" stroke="#24506a"/>
+    <text x="53" y="141" text-anchor="middle">Python</text>
+    <rect x="96" y="122" width="96" height="28" rx="8" fill="#122033" stroke="#24506a"/>
+    <text x="144" y="141" text-anchor="middle">TensorFlow</text>
+    <rect x="200" y="122" width="56" height="28" rx="8" fill="#122033" stroke="#24506a"/>
+    <text x="228" y="141" text-anchor="middle">Keras</text>
+    <rect x="264" y="122" width="56" height="28" rx="8" fill="#122033" stroke="#24506a"/>
+    <text x="292" y="141" text-anchor="middle">Flask</text>
+    <rect x="18" y="158" width="104" height="28" rx="8" fill="#122033" stroke="#24506a"/>
+    <text x="70" y="177" text-anchor="middle">MobileNetV2</text>
+    <rect x="130" y="158" width="72" height="28" rx="8" fill="#122033" stroke="#24506a"/>
+    <text x="166" y="177" text-anchor="middle">OpenCV</text>
+    <rect x="210" y="158" width="96" height="28" rx="8" fill="#122033" stroke="#24506a"/>
+    <text x="258" y="177" text-anchor="middle">LangChain</text>
+  </g>
+</svg>

@@ -26,23 +26,41 @@
 
 <h2 align="center">Featured Projects</h2>
 
-<p align="center">
-  <img src="./assets/projects.svg" alt="Featured projects. AI-Powered Resume Analyzer: parses resumes, scores them against a job with Groq, and ranks candidates with JWT. Stack: React, ASP.NET Core, SQL Server, EF Core, Groq, JWT. Medicinal Plant Identification: identifies 19 medicinal plants from a leaf image with MobileNetV2, Flask, and a LangChain assistant. Stack: Python, TensorFlow, Keras, Flask, MobileNetV2, OpenCV, LangChain. Plant Disease Detection: classifies a leaf as Black Rot, ESCA, Healthy, or Leaf Blight. Stack: Python, TensorFlow, Keras, Flask. Product Catalog with Redis: reads Redis first, then SQL Server on a miss. Stack: C#, ASP.NET Core, SQL Server, Redis, EF Core, React. Personal AI Chatbot: terminal chatbot using GPT-3.5-turbo through Bolt IoT, with the API key read from the environment. Stack: Python, Bolt IoT, GPT-3.5-turbo." width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/MandigaNeeraja/RecruitPro-Hiring-management-system">AI-Powered Resume Analyzer</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://niia-26-cv-analyzer.azurewebsites.net/">Live</a>
-  <br>
-  <a href="https://github.com/MandigaNeeraja/medicinal-plant-identification">Medicinal Plant Identification</a>
-  <br>
-  <a href="https://github.com/MandigaNeeraja/Plant-Disease-Detection">Plant Disease Detection</a>
-  <br>
-  <a href="https://github.com/MandigaNeeraja/RedisLearning">Product Catalog with Redis Caching</a>
-  <br>
-  <a href="https://github.com/MandigaNeeraja/Personal-ChatBot">Personal AI Chatbot</a>
-</p>
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="./assets/project-resume.svg" alt="AI-Powered Resume Analyzer. Parses resumes, scores them against a job with Groq, and ranks candidates with JWT. Stack: React, ASP.NET Core, SQL Server, EF Core, Groq, JWT." width="100%" />
+<br>
+<a href="https://github.com/MandigaNeeraja/RecruitPro-Hiring-management-system">Repository</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://niia-26-cv-analyzer.azurewebsites.net/">Live</a>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="./assets/project-medicinal.svg" alt="Medicinal Plant Identification. Identifies 19 medicinal plants from a leaf image with MobileNetV2, Flask, and a LangChain assistant. Stack: Python, TensorFlow, Keras, Flask, MobileNetV2, OpenCV, LangChain." width="100%" />
+<br>
+<a href="https://github.com/MandigaNeeraja/medicinal-plant-identification">Repository</a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<img src="./assets/project-disease.svg" alt="Plant Disease Detection. Classifies a leaf as Black Rot, ESCA, Healthy, or Leaf Blight. Stack: Python, TensorFlow, Keras, Flask." width="100%" />
+<br>
+<a href="https://github.com/MandigaNeeraja/Plant-Disease-Detection">Repository</a>
+</td>
+<td width="50%" align="center" valign="top">
+<img src="./assets/project-redis.svg" alt="Product Catalog with Redis Caching. Reads Redis first, then SQL Server on a miss. Stack: C#, ASP.NET Core, SQL Server, Redis, EF Core, React." width="100%" />
+<br>
+<a href="https://github.com/MandigaNeeraja/RedisLearning">Repository</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+<img src="./assets/project-chatbot.svg" alt="Personal AI Chatbot. Terminal chatbot using GPT-3.5-turbo through Bolt IoT. The API key is read from the environment. Stack: Python, Bolt IoT, GPT-3.5-turbo." width="100%" />
+<br>
+<a href="https://github.com/MandigaNeeraja/Personal-ChatBot">Repository</a>
+</td>
+</tr>
+</table>
 
 <h2 align="center">Professional Experience</h2>
 
